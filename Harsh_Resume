@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Harsh | Resume</title>
+  <style>
+    body { font-family: Arial, sans-serif; background-color: #f9f9f9; margin: 40px; }
+    .container { background: white; max-width: 800px; margin: auto; padding: 30px; border-radius: 10px; box-shadow: 0 0 10px rgba(0,0,0,0.1); }
+    h1 { text-align: center; }
+    h2 { border-bottom: 2px solid #ccc; padding-bottom: 5px; }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <h1>Harsh</h1>
+    <p><strong>Email:</strong> your-email@example.com</p>
+    <p><strong>Phone:</strong> +91-XXXXXXXXXX</p>
+
+    <h2>Objective</h2>
+    <p>A motivated BCA student from Chandigarh University, eager to learn and build a career in software development and cloud computing.</p>
+
+    <h2>Education</h2>
+    <ul>
+      <li><strong>Bachelor of Computer Applications (BCA)</strong> – Chandigarh University (2023–2026)</li>
+    </ul>
+
+    <h2>Skills</h2>
+    <ul>
+      <li>C++ and Object-Oriented Programming</li>
+      <li>Database Management (MySQL)</li>
+      <li>Cloud Computing Concepts</li>
+      <li>HTML, CSS, JavaScript (Beginner)</li>
+    </ul>
+
+    <h2>Projects</h2>
+    <ul>
+      <li><strong>Library Management System:</strong> A C++ project demonstrating OOP concepts like classes and inheritance.</li>
+      <li><strong>Cloud Computing Presentation:</strong> Explored public, private, and hybrid cloud models.</li>
+    </ul>
+
+    <h2>Achievements</h2>
+    <ul>
+      <li>Participated in university-level tech events and workshops.</li>
+    </ul>
+  </div>
+</body>
+</html>
